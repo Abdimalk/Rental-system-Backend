@@ -75,7 +75,7 @@ const connectDB = async () => {
         //     useNewUrlParser: true,
         //     useUnifiedTopology: true,
         // });
-        await mongoose.connect("mongodb://localhost:27017/RentalSystem", {
+        await mongoose.connect("mongodb+srv://zaynfuker_db_user:i8MNadgVG07BUpNQ@cluster0.gnwq5jq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0", {
             useNewUrlParser: true,
             useUnifiedTopology: true,
         });
